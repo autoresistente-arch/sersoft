@@ -2,7 +2,7 @@
    cat: Sites | Lojas | Blogs | Landing pages | Sistemas
    url: link do site no ar   |  tags: tecnologias  |  cor: cor do cartão */
 const PROJETOS=[
- {nome:"PSYCHORecords",cat:"Sites",desc:"Site desenvolvido por Maurício Silva.",tags:"site, responsivo",url:"#",cor:"#6d28d9"},
+ {nome:"PSYCHORecords",cat:"Sites",desc:"Site desenvolvido por Maurício Silva.",tags:"site, responsivo",url:"#",imagem:"assets/img/psychorecords.png",cor:"#6d28d9"},
  {nome:"SAMAUMA",cat:"Sites",desc:"Site desenvolvido por Maurício Silva.",tags:"site, responsivo",url:"#",imagem:"assets/img/samauma.png",cor:"#0a7a43"},
  {nome:"Tormenta MC",cat:"Sites",desc:"Site desenvolvido por Maurício Silva.",tags:"site, responsivo",url:"https://tormentamc.ss-mauricio-developer.workers.dev/",imagem:"assets/img/tormenta-mc.png",cor:"#0369a1"},
  {nome:"Florzem",cat:"Sites",desc:"Site desenvolvido por Maurício Silva.",tags:"site, responsivo",url:"#",imagem:"assets/img/florzem.png",cor:"#be123c"}
