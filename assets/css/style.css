@@ -14,7 +14,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .logo{font-weight:700;letter-spacing:-.02em}.logo b{color:var(--acc)}
 nav{display:flex;gap:18px;font-size:14px}
 nav a{opacity:.8}nav a:hover{opacity:1;color:var(--acc)}
-@media(max-width:560px){nav a:nth-child(n+4){display:none}}
+@media(max-width:560px){nav a:nth-child(4){display:none}}
 .hero{background:var(--hero);color:var(--heroink);padding:84px 0 96px}
 .hero .tag{color:var(--acc);font-size:14px}
 .hero h1{font-size:clamp(40px,8vw,84px);line-height:1;letter-spacing:-.04em;margin:14px 0 18px}
@@ -30,6 +30,15 @@ h2::before{content:"// ";color:var(--acc);font-family:'JetBrains Mono',monospace
 .sub{color:var(--mut);margin:0 0 32px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
 @media(max-width:760px){.about{grid-template-columns:1fr}}
+.timeline{display:grid;gap:14px;max-width:860px}
+.experience-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.experience-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.experience-card h3{margin:0;font-size:18px}
+.experience-company,.experience-period{margin:4px 0 0;color:var(--mut);font-size:14px}
+.experience-period{white-space:nowrap}
+.experience-card>p{margin:14px 0 0;color:var(--mut)}
+.experience-card .chips{margin-top:14px}
+@media(max-width:560px){.experience-head{flex-direction:column;gap:4px}.experience-period{white-space:normal}}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .stat b{display:block;font-size:30px;color:var(--acc)}.stat span{color:var(--mut);font-size:14px}
