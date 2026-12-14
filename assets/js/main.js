@@ -3,9 +3,10 @@
    url: link do site no ar   |  tags: tecnologias  |  cor: cor do cartão */
 const PROJETOS=[
  {nome:"PSYCHORecords",cat:"Sites",desc:"Um selo para música sem medo de ser diferente — da captação ao master, descubra os lançamentos e o estúdio.",tags:"música, estúdio, gravadora",url:"#",imagem:"assets/img/psychorecords.png",cor:"#6d28d9"},
- {nome:"SAMAUMA",cat:"Sites",desc:"Aromas, sabores e cultura em criações artesanais feitas para transformar pequenos rituais em momentos especiais.",tags:"e-commerce, artesanal, cultura",url:"#",imagem:"assets/img/samauma.png",cor:"#0a7a43"},
+ {nome:"SAMAÚMA",cat:"Sites",desc:"Aromas, sabores e cultura em criações artesanais feitas para transformar pequenos rituais em momentos especiais.",tags:"e-commerce, artesanal, cultura",url:"#",imagem:"assets/img/samauma.png",cor:"#0a7a43"},
  {nome:"Tormenta MC",cat:"Sites",desc:"Do boom bap ao reggae, mergulhe no universo autoral de Tormenta MC e descubra os lançamentos nas plataformas.",tags:"música independente, discografia",url:"https://tormentamc.ss-mauricio-developer.workers.dev/",imagem:"assets/img/tormenta-mc.png",cor:"#0369a1"},
- {nome:"Florzem",cat:"Sites",desc:"Piteiras de vidro feitas à mão, peças únicas e coleções para presentear — com envio para todo o Brasil.",tags:"e-commerce, vidro artesanal",url:"https://florzem.ss-mauricio-developer.workers.dev/",imagem:"assets/img/florzem.png",cor:"#be123c"}
+ {nome:"Florzem",cat:"Sites",desc:"Piteiras de vidro feitas à mão, peças únicas e coleções para presentear — com envio para todo o Brasil.",tags:"e-commerce, vidro artesanal",url:"https://florzem.ss-mauricio-developer.workers.dev/",imagem:"assets/img/florzem.png",cor:"#be123c"},
+ {nome:"Marina Doula",cat:"Sites",desc:"Acompanhamento de doula na gestação, no parto e no pós-parto, em Florianópolis e arredores.",tags:"doula, gestação, parto, pós-parto",url:"https://doula-marina.ss-mauricio-developer.workers.dev/",imagem:"assets/img/doula-marina.png",cor:"#a77963"}
 ];
 /* ===== seus contatos ===== */
 const EMAIL="contato@seudominio.com.br", WHATS="5548991510965";
