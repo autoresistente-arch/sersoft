@@ -6,7 +6,8 @@ const PROJETOS=[
  {nome:"SAMAÚMA",cat:"Sites",desc:"Aromas, sabores e cultura em criações artesanais feitas para transformar pequenos rituais em momentos especiais.",tags:"e-commerce, artesanal, cultura",url:"#",imagem:"assets/img/samauma.png",cor:"#0a7a43"},
  {nome:"Tormenta MC",cat:"Sites",desc:"Do boom bap ao reggae, mergulhe no universo autoral de Tormenta MC e descubra os lançamentos nas plataformas.",tags:"música independente, discografia",url:"https://tormentamc.ss-mauricio-developer.workers.dev/",imagem:"assets/img/tormenta-mc.png",cor:"#0369a1"},
  {nome:"Florzem",cat:"Sites",desc:"Piteiras de vidro feitas à mão, peças únicas e coleções para presentear — com envio para todo o Brasil.",tags:"e-commerce, vidro artesanal",url:"https://florzem.ss-mauricio-developer.workers.dev/",imagem:"assets/img/florzem.png",cor:"#be123c"},
- {nome:"Marina Doula",cat:"Sites",desc:"Acompanhamento de doula na gestação, no parto e no pós-parto, em Florianópolis e arredores.",tags:"doula, gestação, parto, pós-parto",url:"https://doula-marina.ss-mauricio-developer.workers.dev/",imagem:"assets/img/doula-marina.png",cor:"#a77963"}
+ {nome:"Marina Doula",cat:"Sites",desc:"Acompanhamento de doula na gestação, no parto e no pós-parto, em Florianópolis e arredores.",tags:"doula, gestação, parto, pós-parto",url:"https://doula-marina.ss-mauricio-developer.workers.dev/",imagem:"assets/img/doula-marina.png",cor:"#a77963"},
+ {nome:"Mestre Pop",cat:"Sites",desc:"Site institucional para Mestre Pop, apresentando sua trajetória na capoeira, métodos de ensino e portfólio.",tags:"site institucional, capoeira, portfólio",url:"https://mestrepop.ss-mauricio-developer.workers.dev/",imagem:"assets/img/mestre-pop.png",cor:"#68765a"}
 ];
 /* ===== seus contatos ===== */
 const EMAIL="contato@seudominio.com.br", WHATS="5548991510965";
