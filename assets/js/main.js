@@ -27,3 +27,52 @@ $("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if
 $("#mail").href="mailto:"+EMAIL;$("#mail").textContent=EMAIL;
 $("#wpp").href=$("#wa").href="https://wa.me/"+WHATS;
 render();
+
+(()=>{
+ const carousel=$("[data-experience-carousel]");
+ if(!carousel)return;
+ const track=carousel.querySelector(".experience-track");
+ const slides=[...carousel.querySelectorAll(".experience-card")];
+ const dotsContainer=carousel.querySelector("[data-experience-dots]");
+ const counter=carousel.querySelector("[data-experience-counter]");
+ const rotationButton=carousel.querySelector("[data-experience-rotation]");
+ const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+ let current=0,rotationEnabled=!reducedMotion.matches,hovering=false,focused=false,timer;
+
+ dotsContainer.innerHTML=slides.map((_,i)=>`<button class="experience-dot" type="button" aria-label="Ir para experiência ${i+1}" data-slide-to="${i}"></button>`).join("");
+ const dots=[...dotsContainer.querySelectorAll(".experience-dot")];
+ const showSlide=index=>{
+  current=(index+slides.length)%slides.length;
+  track.style.transform=`translateX(-${current*100}%)`;
+  slides.forEach((slide,i)=>slide.setAttribute("aria-hidden",String(i!==current)));
+  dots.forEach((dot,i)=>dot.setAttribute("aria-current",String(i===current)));
+  counter.textContent=`${String(current+1).padStart(2,"0")} / ${String(slides.length).padStart(2,"0")}`;
+ };
+ const syncRotation=()=>{
+  window.clearInterval(timer);
+  if(rotationEnabled&&!hovering&&!focused&&!document.hidden)timer=window.setInterval(()=>showSlide(current+1),6500);
+ };
+ const updateRotationButton=()=>{
+  rotationButton.textContent=rotationEnabled?"Pausar":"Continuar";
+  rotationButton.setAttribute("aria-label",`${rotationEnabled?"Pausar":"Retomar"} avanço automático das experiências`);
+ };
+ carousel.querySelector("[data-experience-prev]").addEventListener("click",()=>{showSlide(current-1);syncRotation()});
+ carousel.querySelector("[data-experience-next]").addEventListener("click",()=>{showSlide(current+1);syncRotation()});
+ dots.forEach((dot,i)=>dot.addEventListener("click",()=>{showSlide(i);syncRotation()}));
+ rotationButton.addEventListener("click",()=>{rotationEnabled=!rotationEnabled;updateRotationButton();syncRotation()});
+ carousel.addEventListener("mouseenter",()=>{hovering=true;syncRotation()});
+ carousel.addEventListener("mouseleave",()=>{hovering=false;syncRotation()});
+ carousel.addEventListener("focusin",()=>{focused=true;syncRotation()});
+ carousel.addEventListener("focusout",event=>{if(!carousel.contains(event.relatedTarget)){focused=false;syncRotation()}});
+ carousel.addEventListener("keydown",event=>{
+  if(event.key==="ArrowLeft"||event.key==="ArrowRight"){
+   event.preventDefault();
+   showSlide(current+(event.key==="ArrowRight"?1:-1));
+   syncRotation();
+  }
+ });
+ document.addEventListener("visibilitychange",syncRotation);
+ updateRotationButton();
+ showSlide(0);
+ syncRotation();
+})();
