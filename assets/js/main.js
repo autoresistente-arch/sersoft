@@ -10,7 +10,7 @@ const PROJETOS=[
  {nome:"Mestre Pop",cat:"Sites",desc:"Site institucional para Mestre Pop, apresentando sua trajetória na capoeira, métodos de ensino e portfólio.",tags:"site institucional, capoeira, portfólio",url:"https://mestrepop.ss-mauricio-developer.workers.dev/",imagem:"assets/img/mestre-pop.png",cor:"#68765a"}
 ];
 /* ===== seus contatos ===== */
-const EMAIL="contato@seudominio.com.br", WHATS="5548991510965";
+const EMAIL="ss.mauricio.developer@gmail.com", WHATS="5548991510965";
 
 const $=s=>document.querySelector(s);
 const cats=["Todos",...new Set(PROJETOS.map(p=>p.cat))];
